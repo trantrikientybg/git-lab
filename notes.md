@@ -1,1 +1,1 @@
-Hello Git, I'm Kien!
+Hello Git!
